@@ -30,14 +30,12 @@ This project focuses on analysing employee data using MySQL. The goal is to expl
 9. Find departments without employees.
 10. Identify employees with NULL salaries.
 11. Replace NULL salary values with zero.
-12. Find the second-highest salary.
-13. Find the third-highest salary.
-14. Count employees earning more than 30,000.
-15. Find minimum salary in each department.
-16. Find maximum salary in each department.
-17. Categorise employees based on salary using CASE.
-18. Display all departments with employee counts, including departments with zero employees.
-19. Find departments whose average salary is greater than the overall company average.
+12. Count employees earning more than 30,000.
+13. Find minimum salary in each department.
+14. Find maximum salary in each department.
+15. Categorise employees based on salary using CASE.
+16. Display all departments with employee counts, including departments with zero employees.
+17. Find departments whose average salary is greater than the overall company average.
 
 ## Key Findings
 - IT department has the highest total salary.
